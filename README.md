@@ -1,4 +1,3 @@
-
 # Cyclistic Bike-Share Case Study
 
 **Business Question:** How do annual members and casual riders use Cyclistic bikes differently?
@@ -20,6 +19,7 @@ The final study population comprised **6,294,288 rides**.
 The analysis used 12 monthly CSV datasets covering November 2025 through October 2026.
 
 **Tools used:**
+
 - **Microsoft Excel** — monthly data preparation and calculated fields.
 - **Python and Pandas** — data consolidation, cleaning and analysis.
 - **Jupyter Notebook** — analytical workflow and documentation.
@@ -30,6 +30,7 @@ The analysis used 12 monthly CSV datasets covering November 2025 through October
 The monthly datasets were consolidated and checked for duplicate ride IDs, study-period boundaries, abnormal ride durations, missing station information and rider-category consistency.
 
 **Key processing results:**
+
 - 35 cross-file duplicate ride IDs were removed.
 - 128 rides outside the study period were excluded from the final study population.
 - 5,157 rides with flagged durations were retained in the dataset but excluded from duration comparisons.
@@ -65,3 +66,8 @@ The dataset records rides, not unique customers. It does not establish individua
 Data was obtained from the [Divvy Historical Trip Data Archive](https://divvy-tripdata.s3.amazonaws.com/index.html). Its use and attribution are subject to the applicable [Divvy Data License Agreement](https://divvybikes.com/data-license-agreement).
 
 No attempt was made to identify individual riders or link trip records to personal or payment information.
+
+## 8. Project Files
+
+- **Final Study Report:** [Portfolio Copy (Word)](Portfolio_Copy.docx)
+- **Jupyter Notebook:** [Cyclistic Bike-Share Analysis — Kaggle](https://www.kaggle.com/code/willy74/cyclistic-bike-share-analysis-google-ada)
